@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio</title>
+    <link rel="icon" type="image/png" href="profile.png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navegação -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo-container">
+                <img src="profile.png" alt="Foto de Perfil" class="profile-pic" onerror="this.src='profile.svg'">
+                <span class="logo-text">João Pedro Santos</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Início</a></li>
+                <li><a href="#sobre" class="nav-link">Sobre</a></li>
+                <li><a href="#projetos" class="nav-link">Projetos</a></li>
+                <li><a href="#habilidades" class="nav-link">Habilidades</a></li>
+                <li><a href="#contato" class="nav-link">Contato</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Seção Hero -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <img src="profile.png" alt="Foto de Perfil" class="hero-profile-pic" onerror="this.src='profile.svg'">
+            <h1>João Pedro </h1>
+            <p class="subtitle"> Cientista de Dados | Bacharel em Sistemas de Informação | Técnico em Informática |
+                Machine Learning</p>
+            <a href="#projetos" class="btn btn-primary">Ver Meus Projetos</a>
+        </div>
+    </section>
+
+    <!-- Seção Sobre -->
+    <section id="sobre" class="sobre">
+        <div class="container">
+            <h2>Sobre Mim</h2>
+            <p>
+                Sou João Pedro, desenvolvedor com experiência em programação, redes e machine learning. Trabalho com
+                Python, Java e C/C++, criando soluções que vão de aplicações web a projetos
+                embarcados com ESP32. Tenho domínio de Linux, automação em Bash, protocolos de rede e troubleshooting,
+                além de experiência prática em análise de dados,
+                pré-processamento. Gosto de integrar software, hardware e dados para construir sistemas eficientes, como
+                aplicações IoT, dashboards em tempo real e pipelines de automação.
+                Busco oportunidades que permitam unir desenvolvimento, redes e ML, contribuindo com soluções práticas,
+                desempenho e engenharia de qualidade.
+            </p>
+        </div>
+    </section>
+
+    <!-- Seção Projetos -->
+    <section id="projetos" class="projetos">
+        <div class="container">
+            <h2>Meus Projetos</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image" style="background: linear-gradient(135deg, #2b5876 0%, #4e4376 100%);">
+                    </div>
+                    <h3>NavalStrike</h3>
+                    <p>Jogo de Batalha Naval distribuído, permitindo partidas em rede. Desenvolvido para a disciplina de
+                        Sistemas Distribuídos.</p>
+                    <div class="project-tags">
+                        <span class="tag">Sistemas Distribuídos</span>
+                        <span class="tag">Python</span>
+                        <span class="tag">Game</span>
+                    </div>
+                    <a href="https://github.com/JPJohn1110/NavalStrike" target="_blank" class="btn btn-secondary">Ver no
+                        GitHub</a>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                    </div>
+                    <h3>Sistema Aéreo</h3>
+                    <p>Sistema completo para gestão de uma companhia aérea, abordando requisitos de sistemas
+                        corporativos complexos.</p>
+                    <div class="project-tags">
+                        <span class="tag">Corporativo</span>
+                        <span class="tag">Gestão</span>
+                        <span class="tag">Web</span>
+                    </div>
+                    <a href="https://github.com/JPJohn1110/Desenvolvimento-de-Sitemas-Corporativos" target="_blank"
+                        class="btn btn-secondary">Ver no GitHub</a>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                    </div>
+                    <h3>Monitoramento IoT</h3>
+                    <p>Protótipo de IoT para monitoramento de mobilidade leito-chão, focado em saúde e segurança.</p>
+                    <div class="project-tags">
+                        <span class="tag">IoT</span>
+                        <span class="tag">C++</span>
+                        <span class="tag">Monitoramento</span>
+                    </div>
+                    <a href="https://github.com/JPJohn1110/IoT-monitoramento-de-mobilidade-leito-ch-o-master"
+                        target="_blank" class="btn btn-secondary">Ver no GitHub</a>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                    </div>
+                    <h3>Data Warehouse</h3>
+                    <p>Projeto de Data Warehouse desenvolvido para o IFNMG, focado em análise e estruturação de dados.
+                    </p>
+                    <div class="project-tags">
+                        <span class="tag">Data Science</span>
+                        <span class="tag">SQL</span>
+                        <span class="tag">BI</span>
+                    </div>
+                    <a href="https://github.com/JPJohn1110/Projeto_DataWarehouse" target="_blank"
+                        class="btn btn-secondary">Ver no GitHub</a>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image" style="background: linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%);">
+                    </div>
+                    <h3>IDS Qwen Distilled</h3>
+                    <p>Projeto de IDS focado na destilação do modelo Qwen 1.5B, explorando otimização de LLMs.</p>
+                    <div class="project-tags">
+                        <span class="tag">IDS</span>
+                        <span class="tag">LLM</span>
+                        <span class="tag">Python</span>
+                    </div>
+                    <a href="https://www.kaggle.com/code/rodrigofaro/projeto-tcc-qwen-1-5b-destilled" target="_blank"
+                        class="btn btn-secondary">Ver no Kaggle</a>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image"
+                        style="background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 99%, #fecfef 100%);"></div>
+                    <h3>Gerenciador de Requisições</h3>
+                    <p>Sistema completo para gestão de requisições com Dashboard, CRUD, uploads e filtros avançados.</p>
+                    <div class="project-tags">
+                        <span class="tag">Django</span>
+                        <span class="tag">Docker</span>
+                        <span class="tag">PostgreSQL</span>
+                    </div>
+                    <a href="https://github.com/JPJohn1110/GerenciadorDeRequisi-es" target="_blank"
+                        class="btn btn-secondary">Ver no GitHub</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Habilidades -->
+    <section id="habilidades" class="habilidades">
+        <div class="container">
+            <h2>Habilidades</h2>
+            <div class="skills-grid">
+                <div class="skill">
+                    <h3>Frontend</h3>
+                    <ul>
+                        <li>HTML5 & CSS3</li>
+                        <li>JavaScript</li>
+                    </ul>
+                </div>
+                <div class="skill">
+                    <h3>Backend</h3>
+                    <ul>
+                        <li>Java</li>
+                        <li>Databases</li>
+                        <li>REST APIs</li>
+                    </ul>
+                </div>
+                <div class="skill">
+                    <h3>Data Science</h3>
+                    <ul>
+                        <li>Python</li>
+                        <li>Machine Learning</li>
+                        <li>Data Visualization</li>
+                    </ul>
+                </div>
+                <div class="skill">
+                    <h3>Ferramentas</h3>
+                    <ul>
+                        <li>Git & GitHub</li>
+                        <li>VS Code</li>
+                        <li>Docker</li>
+                        <li>PowerBI</li>
+                        <li>Apache Hop</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Contato -->
+    <section id="contato" class="contato">
+        <div class="container">
+            <h2>Entre em Contato</h2>
+            <div class="contact-content">
+                <p>Estou sempre aberto a novas oportunidades e projetos interessantes.</p>
+                <div class="contact-links">
+                    <a href="mailto:jpsr.jpsantos@gmail.com" class="btn btn-primary">Enviar Email</a>
+                    <a href="https://github.com/JPJohn1110" target="_blank" class="btn btn-secondary">GitHub</a>
+                    <a href="https://www.linkedin.com/in/rodrigues-j-p-s/" target="_blank"
+                        class="btn btn-secondary">LinkedIn</a>
+                    <a href="https://wwws.cnpq.br/cvlattesweb/PKG_MENU.menu?f_cod=97202F2741B353EF06FE60F05DD251BB#"
+                        target="_blank" class="btn btn-secondary">Currículo Lattes</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2025 João Pedro. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
